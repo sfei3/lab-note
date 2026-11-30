@@ -1,0 +1,22 @@
+[server]
+# allow big instrument exports through the browser uploader (MB). For multi-GB
+# microscopy files prefer "From path on disk" or the inbox folder.
+maxUploadSize = 2048
+headless = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#5b45d6"
+backgroundColor = "#faf9ff"
+secondaryBackgroundColor = "#f1effa"
+textColor = "#221c48"
+borderColor = "#dedbec"
+
+[theme.sidebar]
+backgroundColor = "#332687"
+secondaryBackgroundColor = "#493b9f"
+textColor = "#f6f4ff"
+primaryColor = "#dccfff"

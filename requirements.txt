@@ -1,0 +1,8 @@
+streamlit>=1.50
+pandas>=2.0
+openpyxl>=3.1
+pillow>=10.0
+numpy>=1.26
+
+# optional AI assist via Codex (ChatGPT subscription), stdlib-only sibling project:
+#   python -m pip install -e "../local-agent-bridge"

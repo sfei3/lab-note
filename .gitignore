@@ -1,0 +1,31 @@
+# Only reviewed release files are tracked. Add a path here to publish a new file.
+*
+!*/
+!/.gitignore
+!/.streamlit/config.toml
+!/README.md
+!/app.py
+!/labnote/__init__.py
+!/labnote/ai.py
+!/labnote/cli.py
+!/labnote/core.py
+!/labnote/extract.py
+!/labnote/sample.py
+!/requirements.txt
+!/run_app.bat
+!/tests/test_workflow.py
+
+# Local data always stays outside this repository.
+real_data/
+vault/
+documents/
+reports/
+.vendor/
+.venv/
+__pycache__/
+.env
+*.sqlite3
+*.sqlite
+*.log
+.streamlit/secrets.toml
+labnote.config.json
